@@ -1,6 +1,7 @@
 # Tarvena dla Claude
 
-Wersja 0.97.6. Operaty wodnoprawne, mapy, zlewnie, obliczenia i wnioski w projektach Tarvena.
+Wersja 0.97.6. Operaty wodnoprawne, mapy, zlewnie, obliczenia i wnioski w projektach
+[Tarvena](https://tarvena.pl) — od zlewni do operatu wodnoprawnego.
 
 ```text
 /plugin marketplace add niedabylskim/claude-plugins
